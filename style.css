@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzj2INfr0D6RjtsVueXQsuJBymhqWcVCe6wlWilpsUoQ&s=10");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+.content{
+    position:absolute;
+    top:30px;
+    width:100%;
+    text-align:center;
+}
+
+.content h1{
+    font-size:15px;
+    color:white;
+    letter-spacing:2px;
+    text-shadow:3px 3px 8px rgba(0,0,0,0.6);
+    margin-bottom:10px;
+}
+
+.content p{
+    font-size:7px;
+    color:rgb(246, 245, 251);
+    font-style:italic;
+    text-shadow:2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.collage{
+    position:relative;
+    width:650px;
+    height:650px;
+}
+
+/* Diamond Box */
+.diamond{
+    position:absolute;
+    width:170px;
+    height:170px;
+    overflow:hidden;
+    background:#fff;
+    transform:rotate(45deg);
+    border-radius:8px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    transition:0.4s;
+}
+
+.diamond:hover{
+    transform:rotate(45deg) scale(1.08);
+    box-shadow:2px 15px 35px rgba(0,0,0,.45);
+}
+
+/* Image */
+.diamond img{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:145%;
+    height:145%;
+    object-fit:cover;
+    object-position:center;
+    transform:translate(-50%,-50%) rotate(-45deg);
+}
+
+/* Top Left */
+.d1{
+    top:35px;
+    left:35px;
+}
+
+/* Top Right */
+.d2{
+    top:35px;
+    left:455px;
+}
+
+/* Center */
+.d3{
+    width:250px;
+    height:250px;
+    top:200px;
+    left:200px;
+    z-index:10;
+}
+
+.d3 img{
+    width:145%;
+    height:145%;
+}
+
+/* Bottom Left */
+.d4{
+    top:455px;
+    left:35px;
+}
+
+/* Bottom Right */
+.d5{
+    top:455px;
+    left:455px;
+}
